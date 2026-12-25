@@ -1,18 +1,84 @@
-<a href="https://calendly.com/thefostersoft/sap">
+<p align="center">
+  <a href="https://thefostersoft.com"><picture>
+    <source media="(max-width: 600px)" srcset="banner-phone.svg">
+    <img src="banner.svg" width="100%" alt="Foster Technologies. SAP Business One for small and mid-size companies.">
+  </picture></a>
+</p>
+
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="building-phone.svg">
-    <img src="building.svg" width="100%" alt="A company building with its front wall cut away. Upstairs are the online shop and the finance office, where someone asks: who hasn't paid yet? The warehouse is at street level. In the basement, two people in gold helmets look after a machine called SAP Business One. Gold pipes carry the orders between the floors.">
+    <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg">
+    <img src="typing-light.svg" alt="We make it fit the way you work. We're still here when it breaks.">
   </picture>
-</a>
+</p>
 
-### SAP Business One is the machine in the basement. We look after it.
+## Hello from Foster 👋
 
-When it runs well, nobody upstairs thinks about it. Orders from the web shop reach the warehouse by themselves, and the accounts close on time.
+- **Who we are:** a software team that works only on SAP Business One, the system that runs a company's sales, stock and accounts.
+- **Who we help:** companies that are new to it, and companies that have had it for years.
+- **Who you'll talk to:** the developers who do the work.
+- **Where we are:** Lahore in Pakistan and Darien in Illinois, working the hours of both.
+- **Our code:** it belongs to our clients, so you won't find it here.
 
-We set it up and connect it to the systems around it. When it's missing something, we build it. Then we stay for support. We also build AI agents on top of it, so your finance lead can ask who hasn't paid yet and skip the report.
+<p align="center">
+  <a href="https://calendly.com/thefostersoft/sap"><img src="https://img.shields.io/badge/Book_a_call-30_minutes,_free-FFC233?style=for-the-badge&labelColor=0A2342" alt="Book a free 30-minute call"></a>
+  <a href="mailto:info@thefostersoft.com"><img src="https://img.shields.io/badge/Email-Write_to_us-FFC233?style=for-the-badge&labelColor=0A2342" alt="Email us"></a>
+  <a href="https://thefostersoft.com"><img src="https://img.shields.io/badge/Website-Have_a_look-FFC233?style=for-the-badge&labelColor=0A2342" alt="Our website"></a>
+  <a href="https://www.linkedin.com/company/thefostersoft"><img src="https://img.shields.io/badge/LinkedIn-Follow_us-FFC233?style=for-the-badge&labelColor=0A2342" alt="Our LinkedIn page"></a>
+</p>
 
-You won't find code here. What we build runs inside our clients' companies, and we keep it private.
+## What we can do for you
 
-If your SAP B1 is giving you trouble, [book a free 30-minute call](https://calendly.com/thefostersoft/sap) or write to info@thefostersoft.com. We're in Lahore, Pakistan, and Darien, Illinois.
+- **Setup:** we install SAP Business One and move your old data in.
+- **Add-ons:** if SAP is missing a screen, a check or a printout, we build it.
+- **Connections:** orders from your online shop or CRM land in SAP without anyone typing them.
+- **AI agents:** ask "Who hasn't paid yet?" and get the answer from your live data.
+- **Support:** we keep it up to date and answer your team's questions.
 
-<sub>SAP and SAP Business One are trademarks or registered trademarks of SAP SE or its affiliates in Germany and other countries. Foster Technologies is independent of SAP.</sub>
+> Not sure what you need? [Book a free call](https://calendly.com/thefostersoft/sap) or [write to us](mailto:info@thefostersoft.com).
+
+## Tools we work with
+
+<table>
+  <tr>
+    <th align="left">SAP</th>
+    <td>
+      <img src="https://img.shields.io/badge/SAP_Business_One-0070F2?style=for-the-badge" alt="SAP Business One">
+      <img src="https://img.shields.io/badge/SAP_HANA-0070F2?style=for-the-badge" alt="SAP HANA">
+      <img src="https://img.shields.io/badge/Crystal_Reports-0070F2?style=for-the-badge" alt="Crystal Reports">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Online shops</th>
+    <td>
+      <img src="https://img.shields.io/badge/WooCommerce-873EFF?style=for-the-badge" alt="WooCommerce">
+      <img src="https://img.shields.io/badge/Shopify-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">CRM and email</th>
+    <td>
+      <img src="https://img.shields.io/badge/HubSpot-FF5C35?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot">
+      <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge" alt="Salesforce">
+      <img src="https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black" alt="Mailchimp">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dashboards</th>
+    <td>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">We build with</th>
+    <td>
+      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#">
+      <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge" alt=".NET">
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>SAP and SAP Business One are trademarks of SAP SE. Foster Technologies is an independent company.</sub></p>
+
+<p align="center"><img src="footer.svg" width="100%" alt=""></p>
